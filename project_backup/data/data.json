@@ -1,0 +1,1406 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "ultima_actualizacion": null
+  },
+  "estado_app": {
+    "fase": "INGESTA",
+    "excel_validado": false,
+    "resoluciones_generadas": false
+  },
+  "solicitudes": [
+    {
+      "id": "8f6faae8-baa3-49da-a0c2-94895f8e4a7a",
+      "estado": "VALIDADA",
+      "proveedor": {
+        "rut": "12.345.678-9",
+        "nombre": "Juan Pérez"
+      },
+      "finanzas": {
+        "total_mensual": 1200000
+      },
+      "fechas": {
+        "inicio": "2025-01-01",
+        "termino": "2025-12-31"
+      }
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "proveedor": {},
+      "finanzas": {},
+      "fechas": {},
+      "clasificacion": {},
+      "estado": "EXCEL_COMPLETADO"
+    },
+    {
+      "id": "f592a752-e23c-472b-b7a9-402a03ece176",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n     \n  \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n \n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: Manuel Exequiel Rodríguez Orellana RUT: 13.047.983-9\nProfesión: Técnico en Conectividad y Redes Nacionalidad: Chilena\n\nDomicilio: John Kennedy 12921, Santiago\nComuna: La Pintana Email: manuel.rodriguezoOredsalud.gob.cl\n\n  \n \n\n    \n\n \n \n\n   \n\n \n\n    \n\n     \n \n\n \n \n\nExclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\nDesarrollo Estratégico | servicIO(CR): [Técnologias de Información _ ] uniaDico: Jinformática |\n\nTIPO DE SERVICIOS A CONTRATAR w\n\nMEDICINA GENERAL [___ forro serv. PROFESIONAL CLÍNICO: SERV. PROFESIONAL NO CLÍNICO:\n| [MEDICINA CON ESPECIALIDAD:\n\n    \n \n\n \n \n   \n \n\n \n\n    \n         \n\n     \n \n   \n\n \n\n \n\n    \n \n \n\n   \n\n| ]serviciOS DE ENFERMERÍA [OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| serv. DEKINESIOLOGIA\n\nSERVICIOS DE TENS e ADMINISTRATIVO\n\n   \n    \n   \n\n¡Justificación de la Contratación:\n\nHORAS MENSUALES A\nCONTRATAR 176 horas FECHA TERMINO CONTRATO 31-05-2026\n\nMONTO MENSUAL\n1.320.000 600.000\nOro MENS Pq AS\n\n: 'ADÑ\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION TECNICO\nPROFESIONAL U OTRA CERTIFICACION. SOLO PARA SERVICIOS PROFESIONALES Y TECNICOS. pl]\n\n. ANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SEGURIDAD! SOLO RENOVACION:3 JA 3 % o |\n\n  \n  \n   \n   \n\n      \n  \n \n  \n\n  \n         \n    \n  \n\n \n\n \n  \n    \n\n   \n  \n  \n \n\n  \n   \n\nQUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: INDICAR CON UNA X]\nIrma Matus de la Parra ]\n\n   \n\nNOMBRE:\n\n     \n\n  \n\n \n\nCARGO: Jefatura C.R. Tecnologías de Informacón\n\nirma.matusdelaparra(Oredsalud.gob.cl\n241966\n\nTOA RECTAS DER MOSPAL\n\nSV Y\nNit )_| \"FIRMA Y TIMBRE: 4) ¿ /\n\nbo p aL ] + Z\nod Es ;\n\nQu Cl rc 7 von Jun cados Pé Z\n\n“[EecHem ori 05-01-2026 FECHA AUTORIZA: 05-01-2026\n\nISÚBDIRECIÓN: DESARROLLO ESTRATEGICO” SUBDIRECCIÓN ADMINISTRATIVA(S)\n\n     \n\n  \n \n\n \n\nCORREO:\n\n \n  \n\n \n\n \n  \n \n \n\n  \n\n \n\n \n\n    \n     \n  \n\n  \n\n \n \n\n \n\n  \n\n \n\n  \n\n \n\f"
+    },
+    {
+      "id": "30b0e6bb-ab61-4854-84a2-e1f352558cc5",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n| SOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n  \n\n \n \n \n \n\n \n\nFECHA DE SOLICITUD:\n\n  \n\nNombre: JOSE FRANCISCO ORTIZ ARELLANO Rut: 12.628.664-3\nProfesión: TECNICO EN GASFITERIA Nacionalidad: CHILENA\nDomicilio: PASAJE BURIL N” 8648\n\nComuna: PUDAHUEL Email: joseortiz74(2 gmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna HepatiksB: AA\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n      \n\n \n\n   \n   \n  \n  \n  \n \n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n  \n\n \n\n \n\n \n\n \n\n   \n\nMEDICINA GENERAL pi PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS; SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA os FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A FECHA TERMINO\nc) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 990.000 CONTRATO $ 1.980.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBUGATORIO PARATODAS EAS SOLETUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOJRARA SERVICIOS CLINICOS. [A\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n \n\n   \n \n\n  \n \n\n  \n  \n  \n \n\n  \n\n \n   \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n   \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n    \n \n\n     \n   \n\nNOMBRE CRISTIAN MICHEL HERNANDEZ\n\n \n\n  \n\nMANTENIMIENTO INFRAESTRUCTURA\n\ncristian.michelO redsalud.gob.cl\n\n \n\nCARGO:\n\n  \n\nCORREO:\nANEXOS:\n\n     \n   \n \n\n \n\nFIRMA Y\n\n \n\f"
+    },
+    {
+      "id": "beec1036-cdd8-4a17-a1bd-38176e03a38d",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n     \n  \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n \n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: Manuel Exequiel Rodríguez Orellana RUT: 13.047.983-9\nProfesión: Técnico en Conectividad y Redes Nacionalidad: Chilena\n\nDomicilio: John Kennedy 12921, Santiago\nComuna: La Pintana Email: manuel.rodriguezoOredsalud.gob.cl\n\n  \n \n\n    \n\n \n \n\n   \n\n \n\n    \n\n     \n \n\n \n \n\nExclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\nDesarrollo Estratégico | servicIO(CR): [Técnologias de Información _ ] uniaDico: Jinformática |\n\nTIPO DE SERVICIOS A CONTRATAR w\n\nMEDICINA GENERAL [___ forro serv. PROFESIONAL CLÍNICO: SERV. PROFESIONAL NO CLÍNICO:\n| [MEDICINA CON ESPECIALIDAD:\n\n    \n \n\n \n \n   \n \n\n \n\n    \n         \n\n     \n \n   \n\n \n\n \n\n    \n \n \n\n   \n\n| ]serviciOS DE ENFERMERÍA [OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| serv. DEKINESIOLOGIA\n\nSERVICIOS DE TENS e ADMINISTRATIVO\n\n   \n    \n   \n\n¡Justificación de la Contratación:\n\nHORAS MENSUALES A\nCONTRATAR 176 horas FECHA TERMINO CONTRATO 31-05-2026\n\nMONTO MENSUAL\n1.320.000 600.000\nOro MENS Pq AS\n\n: 'ADÑ\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION TECNICO\nPROFESIONAL U OTRA CERTIFICACION. SOLO PARA SERVICIOS PROFESIONALES Y TECNICOS. pl]\n\n. ANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SEGURIDAD! SOLO RENOVACION:3 JA 3 % o |\n\n  \n  \n   \n   \n\n      \n  \n \n  \n\n  \n         \n    \n  \n\n \n\n \n  \n    \n\n   \n  \n  \n \n\n  \n   \n\nQUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: INDICAR CON UNA X]\nIrma Matus de la Parra ]\n\n   \n\nNOMBRE:\n\n     \n\n  \n\n \n\nCARGO: Jefatura C.R. Tecnologías de Informacón\n\nirma.matusdelaparra(Oredsalud.gob.cl\n241966\n\nTOA RECTAS DER MOSPAL\n\nSV Y\nNit )_| \"FIRMA Y TIMBRE: 4) ¿ /\n\nbo p aL ] + Z\nod Es ;\n\nQu Cl rc 7 von Jun cados Pé Z\n\n“[EecHem ori 05-01-2026 FECHA AUTORIZA: 05-01-2026\n\nISÚBDIRECIÓN: DESARROLLO ESTRATEGICO” SUBDIRECCIÓN ADMINISTRATIVA(S)\n\n     \n\n  \n \n\n \n\nCORREO:\n\n \n  \n\n \n\n \n  \n \n \n\n  \n\n \n\n \n\n    \n     \n  \n\n  \n\n \n \n\n \n\n  \n\n \n\n  \n\n \n\f"
+    },
+    {
+      "id": "39b26d4b-0e6e-4001-96a6-5eeae47b5117",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n| SOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n  \n\n \n \n \n \n\n \n\nFECHA DE SOLICITUD:\n\n  \n\nNombre: JOSE FRANCISCO ORTIZ ARELLANO Rut: 12.628.664-3\nProfesión: TECNICO EN GASFITERIA Nacionalidad: CHILENA\nDomicilio: PASAJE BURIL N” 8648\n\nComuna: PUDAHUEL Email: joseortiz74(2 gmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna HepatiksB: AA\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n      \n\n \n\n   \n   \n  \n  \n  \n \n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n  \n\n \n\n \n\n \n\n \n\n   \n\nMEDICINA GENERAL pi PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS; SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA os FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A FECHA TERMINO\nc) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 990.000 CONTRATO $ 1.980.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBUGATORIO PARATODAS EAS SOLETUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOJRARA SERVICIOS CLINICOS. [A\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n \n\n   \n \n\n  \n \n\n  \n  \n  \n \n\n  \n\n \n   \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n   \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n    \n \n\n     \n   \n\nNOMBRE CRISTIAN MICHEL HERNANDEZ\n\n \n\n  \n\nMANTENIMIENTO INFRAESTRUCTURA\n\ncristian.michelO redsalud.gob.cl\n\n \n\nCARGO:\n\n  \n\nCORREO:\nANEXOS:\n\n     \n   \n \n\n \n\nFIRMA Y\n\n \n\f"
+    },
+    {
+      "id": "da85878c-1eb8-42b8-828b-c66057c3ccb6",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n|\nMINISTERIO DE SALUD |\n|\n|\n1\n\n \n\nNombre: HECTOR MARIO POBLETE VILLARREAL Rut: 8.866,456-6\nProfesión: TÉCNICO EN ADMINISTRACIÓN COMERCIO EXTERIOR Nacionalidad: CHILENA\nDomicilio: POETAS CHILENOS NO 1014\n\nComuna: MAIPU Email: mpoblete_736' hotmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\nN? Registro Superintendencia de Salud: Especialidad:\n\n \n\nIndicar si cuenta con vacuna Hepatitis B:\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nTIPO DE SERVICIOS A CONTRATAR\n\nMEDICINA GENERAL Ve PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\n\nMEDICINA CON ESPECIALIDAD:\n\n \n\n \n\n   \n   \n   \n   \n  \n \n\n \n\n \n\n \n\n \n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\n\n \n\n \n\n \n\n \n\n \n\nSERVICIOS DE ENFERMERÍA 'OTROS SERV. TECNICOS: Pl SERV. AUX. DE SERVICIO\nSERV. AA OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A\n\n£) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 1.540.000 CONTRATO $ 3.080.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nOBLIGATORIO PARA TODAS LAS\nSOLICTUDES\nSOLO PARA SERVICIOS CLINICOS.\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n    \n \n\n \n\n      \n \n \n \n \n \n      \n\n  \n  \n     \n   \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n  \n\n \n \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n \n\n| SOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\n\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA (DICAR ORMLUNAD\nCOMPROBADA: O A\nNOMBRE: SOLANGE AVILA OLIVARES ete\nCARGO: JEFE DE SERVICIOS GENERALES\nCORREO: solange.avilaMredsalud.gob.cl ospltal San Juan de Dig ds\n\nANEXOS: [286778 |] |] FIRMA Y TIÁBRE\nAT y -\n6 AUTORIZAN DIRECTIVOS DEL HOSPITAL 171\n\n \n \n\n \n\n \n\ne EDS\nFIRMA y images A ALO A FIRMA Y TIMBRE: , a\n\f"
+    },
+    {
+      "id": "3eb42184-1d1f-4ed8-b95e-e79c159972ee",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: MANUEL ANTONIO FREDES QUIJADA Rut: 12.057.286-5\n\nProfesión: MAESTRO SOLDADOR Nacionalidad: CHILENA\nDomicilio: CALETA PISAGUA VIEJA 843\n\n   \n\n \n\n \n\nComuna: PUENTE ALTO Email: manuel.fredes.19670 gmail.com\n\nExclusivo para Prestación de Servicios Clínicos\nN* Registro Superintendencia de Salud: Especialidad:\nindicar si cuenta con vacuna Hepatitis B: A\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n \n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n   \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL Y PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\nJustificación de la Contratación:\n\n \n\n  \n  \n   \n   \n\n \n \n  \n \n  \n \n\n    \n\na) VALOR HORA 01.01.2026\n\n  \n\nb) HORAS MENSUALES A\nCONTRATAR\n\nc) MONTO MENSUAL\nAUTORIZADO (a*b)\n\nFECHA TERMINO\nMONTO TOTAL DEL\n$1-045.000 CONTRATO\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\nOBLIGATORIO PARA TODAS LAS SOLICTUDES\nSOLO PARA SERVICIOS CLINICOS.\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\n  \n\n$ 2.090.000\n\n  \n        \n\n     \n     \n    \n \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n  \n\n    \n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n     \n \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\ne CRISTIAN MICHEL HERNANDEZ\nCARGO: MANTENIMIENTO INFRAESTRUCTURA\n\nCORREO: cristian.michelO redsalud.gob.cl\nANEXOS: 242396 ZA ARA |\n\n\"a Dacuisos Ed .. AUTORIZAN DIRECTIVOS DEL HOSPITAL : LA 7] O\nY\n\nFIRMA Y Ain DAN\n\nSOLO RENOVACIONM\n\n \n\n \n\n \n\n3\ne\nRW:\ne\n\f"
+    },
+    {
+      "id": "e6010ad2-5e7c-4241-b02c-d08dc16e0075",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE $\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\n\n \n\nA PROVEEDORES PERSONA NATURAL\n\n0 026 *Debe ser anterior al inicio de! servicio\n\n \n\n \n\n   \n\nXIMENA EDITH ROJA ALINA A\n\n \n\n    \n \n\n     \n\nN RMERA MAIRONA Nacionalidad: (>| NA\nDS \"PABTO P E U\n\nComuna: HUECHURABA Emal:X]MENA.ROJASOGMAIL.COM\n\nExclusivo para Prestacion de Servicios Clinicos\nN2 Registro Superintendencia de Salud: Especialidad: .\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\n» ANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nsusomecio: > Tssvaor > T ombnoca: [INVESTIGACIÓN\nTIPO DE SERVICIOS A CONTRATAR\n\nMEDICINA GENERAL [___ Jorro serv. PROFESIONAL CLÍNICO: | A_ [serv. PROFESIONAL NO CLÍNICO:\n| | mEDICINA.CON ESPECIALIDAD:\n\n     \n \n \n\n \n      \n   \n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\n| |servicios DE enfermería OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| | serv. DE kINESIOLOGIA OTROS SERV:\n\nJustificación de la Contratación:\n\nLIDERAR EQUIPO ETESA Y CONVENIOS NO CLÍNICOS\n\nADJUNTOS ALA SOLICITUD(Marcar:con una X)\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO, OBLIGATORIO PARA TODAS LAS\n***EL QUE DEBE SER ANTERIOR AI INICIO DE LOS SERVICIOS*** SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS.\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION SOLO PARA SERVICIOS PROFESIONALES Y\nTECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\n7 h _ANTECEDENTES DEL ADMINISTRADOR DEL CON]\n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SOLO RENOVACIÓN ———\nSEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: (INDICAR CON UNAM ii\n0\n\nNombre: |] Felipe Rosales Lillo\n\nCARGO: || Jefe Unidad de Investigación, Desarrollo, Docencia e Innovación\nCORREO: || felipe.rosalesfHredsalud.gob.cl\n\nANEXOS:\n\nA\nYA romer | aa ld |\nFECHA AUTORIZA: dy IA II faro TADA\ny N r\n\nUM AA le SUBDIRECCIÓN ADMINISTRATIVA\n\n \n\f"
+    },
+    {
+      "id": "a483b3b3-d85b-4511-9d13-00b44da4bf12",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n \n\nNombre: NORBERTO MONTECINOS CAMPOS Rut: 5,493.654-0\nProfesión: MAESTRO Nacionalidad: CHILENA\nDomicilio: SAN PABLO +$10877 DPTO 111\n\nComuna: LA FLORIDA Email: nono.montecino.camposOgmail.com\n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: o\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n \n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL e PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. A OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\nb) HORAS MENSUALES A | FECHA TERMINO CONTRATO 28.02.2026\n\nCONTRATAR\n\n€) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 1.320.000 CONTRATO $ 2.640.000\n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\nOBLIGATORIO PARA TODAS LAS\nSOLICTUDES\nSOLO PARA SERVICIOS CLINICOS. IA\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n  \n  \n \n\n \n \n    \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\n \n \n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n \n    \n     \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\nNOMBRE: SOLANGE AVILA OLIVARES\nCARGO: JEFE DE SERVICIOS GENERALES 3\ndl ¿o a\n\n56 selfiradmints\nCORREO: solange.avila Gredsalud.gob.cl Hospital San Juan di 9/0 los\nANEXOS: 286776 po RA TAE\n\ny\nAUTORIZAN DIRECTIVOS DEL HOSPITAL : ISE\n\nSOLO RENOVACION\n\n \n\n(INDICAR CON UNA X)\nS\n8 Jefe CC Servicios\n\n   \n\nGenerales\n\n  \n   \n   \n \n \n\n \n\n \n     \n\nEAT ERA\ncamana vitae: Loria ANNA FIRMA Y TIMBRE:\n\nA Y\n“a Das\n\n \n\n \n\n \n\f"
+    },
+    {
+      "id": "52fe9b73-d440-4c30-8638-b28529817f4e",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES P£RSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\nNombre: MARIA CRISTINA ASTROZA JARA Rut: 11,113.388-3\n\nProfesión: CONTADOR AUDITOR Nacionalidad: CHILENA\nDomicilio: GENERAL JOFRE + 70 DPTO 611\n\n \n\nComuna: SANTIAGO CENTRO Email: cristina.astroza(O gmail.com\n\nExclusivo para Prestación de Servicios Clínicos\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B:\n\n   \n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nSERVICIO(CR) CONTROL\n1 UNIDADI(CC): INTERNO\n\nTIPO DE SERVICIOS A CONTRATAR\n\nSUBDIRECION:\n\n \n    \n \n     \n\n      \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL O PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. A OTROS SERV:\n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA\n\n \n \n \n \n  \n\n \n\n \n\n01.01.2026\n\n9.000 FECHA INICIO CONTRATO\n\n28.02.2026\n\n  \n \n \n \n\nb) HORAS MENSUALES A 190 FECHA TERMINO\nCONTRATAR CONTRATO\nMONTO TOTAL DEL\n$ 1.710.000 CONTRATO\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n+**EL QUE DEBE SER ANTERIOR Al INICIO DE Los serviciosts» | OBLIGATORIO PARA TODAS LAS SOLICTUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOPARA' SERVICIOS CLINICOS:\n\nc) MONTO MENSUAL\n\nAUTORIZADO (a*b) $ 3.420.000\n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, SOLO PARA SERVICIOS PROFESIONALES Y\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n   \n  \n\n \n   \n    \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\nDEBORAH STUBING\nJEFA CONTROL INTERNO\ndeborah.stubingOredsalud.gob.cl\n\n   \n\nSOLO RENOVACION\n(INDICAR CON UNA X)\n\n   \n\n   \n\n  \n\nAGO po\n7\n\nAS\n\nNOMBRE\n\n \n\nCARGO:\n\n  \n\n  \n \n \n\nCORREO:\nANEXOS:\n\n   \n  \n  \n  \n\n286842\n\n \n\n \n\nAUTORIZAN DIRECTIVOS DEL HOSPITAL :\n\nCIDRAA Y\n\f"
+    },
+    {
+      "id": "a40f121a-e126-4421-9b4a-35d623c2a96d",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n \n \n\n \n  \n    \n   \n    \n \n\nMINISTERIO DE SALUD\n\nSERVICIO SALUD METROPOLITANO OCCIDENTE +0\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\n\nA PROVEEDORES PERSONA NATURAL\n\n  \n\n    \n\nPO Q\n\nNombre Mew Costelol Ploro, aut: +03, 593-/ |]\nProfesión: EnlerrmtAQ . Nacionalidad:  ChelenQ\n\n'omicilio: O a RS A e e\no Exclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: ZN ara? Especialidad:\n\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\n      \n  \n\n'\n\n  \n     \n\n \n    \n\n        \n   \n   \n \n   \n       \n   \n \n \n\n   \n\nuo | 3PDE [sw] 6209  Tuwwwo[ bo |\n£ TIPO DE SERVICIOS A CONTRATAR.\n\n| [mEDICINA GENERAL [Tormo serv. PROFESIONAL CLÍNICO: — | JSERV. PROFESIONALNO CLÍNICO:\n| — [meDicina CON ESPECIALIDAD: CocUL.CPLD\n\nSERVICIOS DE TE! SERV, ADMINISTRATIVO\n[o SERVICIOS DE ENFERMERÍA ¡OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n\n \n   \n\n  \n \n\n \n\n       \n\n \n   \n\n| ]serv. DE KINESIOLOGIA OTROS SERV:\nJustificación de la Contratación: Ñ y\nO LS Lo compliyiolo? 7 de La nokucro\n\n \n\nDr, 01,20%\nHORAS MENSUALES A - FECHA TERMINÓ 1,0\nPm al 2\n\nMONTO MENSUAL 000 — MONTO TOTAL DEL\nAUTORIZADO 541.404 087 CONTRATO A. 4GL.0OO 7\n\n   \n\n        \n\n   \n\n \n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\n   \n    \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO, OBLIGATORIO PARA TODAS LAS LA\n\n***EL QUE DEBE SER ANTERIOR A5 INICIO DE LOS SERVICIOS*** : SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN El REGISTRO NACIONAL DE PRESTADORES\n\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION — | SOLO PARA SERVICIOS PROFESIONALES Y\nTECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SOLO RENOVACIÓN\nSEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA! INDICAR CON UNA X]\n\nnomere: [gn lera farez Honor\n\n   \n  \n     \n\n   \n  \n\n  \n\n \n\n    \n   \n\nAUTOR: A E\nqe FIRMA Y TIMBRE:\n\nOQ pal Z\n\nVameudiomes | > ¿oa oo]\n\f\n \n\nCERTIFICADO DE ACREDITACIÓN CONFIANZA Y SEGURIDAD CON EL PROVEEDOR\n\nSantiago, _09 de __enero__ 2026\n\nEl Administrador de Contrato, suscribe que los proveedores, deben continuar con las distintas\nPrestaciones de Servicios necesarias para el Hospital San Juan de Dios, quienes las han desarrollan\nde manera íntegra y oportuna, donde considerando la contingencia de pandemia y regreso de los\npacientes a sus controles de salud, las intervenciones quirúrgicas y/o labores administrativas y de\napoyo a la gestión, el Hospital requiere contar los siguientes servicios\n\n \n\nNOMBRE RUT | TIPO DE SERVICIOS\n\n \n\n \n\nMaría del Rosario Costabal Llona 7037593-1 | Codificación GRD\n\n \n\nLa seguridad se encuentra acreditada por la aprobación técnica desde el Administrado de Contrato\nen los del Hospital San Juan de Dios-CDT, no cuenta con registro de incidencias informadas respecto\nal servicio contratado.\n\nEn vista de lo anterior, se certifica que para efectos de contratación y posterior proceso de\nsuministro de dichos servicios, se hace necesario y factible acudir a la causal definida en el Artículo\n8, letra g) de la Ley 19.886, cuando por la naturaleza de la negociación, existan circunstancias o\ncaracterísticas del contrato que hagan del todo indispensable acudir al trato o contratación directa,\nsegún los criterios o casos que señale el reglamento de esta ley, esto es, el Artículo 10, N* 7, letra f),\ncuando por la magnitud e importancia que implica la contratación se hace indispensable recurrir a\nun proveedor determinado en razón de la confianza y seguridad que se derivan de su experiencia\ncomprobada en la provisión de los bienes o servicios requeridos, y siempre que se estime\nfundadamente que no existen otros proveedores que otorguen esa seguridad y confianza.\n\n  \n   \n\narlene Pavez M\n\n \n\n \n\n$,\non\nE ss An$ s:\ne\n\na y\ná Ss ¿p-CoT\nADMINISTRADOR DE CONTRATÓ A\n\nHOSPITAL SAN JUAN DE DIOS- CD.\"\n\n \n\f"
+    },
+    {
+      "id": "e1fce148-de26-4c07-ad1f-619a2f2878fc",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n \n\n   \n \n\nFECHA DE SOLICITUD:\n\n   \n \n\n*Debe ser anterior al inicio del servicio\n\n \n\nNombre: LEONARDO ENRIQUE CAMPOS VARGAS Rut: 11.632.069-K\nProfesión: TECNICO EN CONTABILIDAD Nacionalidad: CHILENA\nDomicilio: VOLCÁN QUIZAPÚ $612 TALAGANTE REGIÓN METROPOLITANA\n\nComuna: TALAGANTE Email: leocampito3420'gmail.com\n\n \n  \n \n \n\n   \n\nExclusivo para Prestación de Servicios Clínicos\nEspecialidad:\n\nA E...\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nSERVICIO(CR) CONTROL\n: UNIDAD(CC): INTERNO\n\n \n  \n \n\nN? Registro Superintendencia de Salud:\nIndicar si cuenta con vacuna Hepatitis B:\n\n \n\n   \n\n \n\n       \n   \n  \n\n \n\nSUBDIRECION:\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nTIPO DE SERVICIOS A CONTRATAR\nMEDICINA GENERAL nv PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n— SERVICIOS DE TENS SERV. ADMINISTRATIVO\n7] SERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: A] SERV. AUX. DE SERVICIO\nSERV. > OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\nFECHA TERMINO\nCONTRATO\nMONTO TOTAL DEL\n$ 855.000 CONTRATO\n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\n \n\n \n  \n  \n\n      \n      \n  \n \n  \n \n \n\na) VALOR HORA 01.01.2026\n\n28.02.2026\n\n \n\nb) HORAS MENSUALES A\nCONTRATAR\n\nc) MONTO MENSUAL\nAUTORIZADO (a*b)\n\n    \n   \n\n       \n   \n\n$ 1.710.000\n\n \n  \n\n \n\n  \n    \n   \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR AI INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n  \n \n\nOBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nSOLO PARA SERVICIOS CLINICOS.\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\n  \n   \n\n    \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n \n \n  \n \n\n     \n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n   \n \n  \n  \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n\nSOLO RENOVACION\n\n \n\nNOMBRE\n\n \n \n \n \n\nDEBORAH STUBING\n\n   \n  \n \n\nCARGO: JEFA CONTROL INTERNO\nCORREO: deborah.stubingO gl\n\nredsalud.gob.cl\n286842 A a\n\n   \n \n\n \n\n \n\nFIRMA Y\n\n \n\f"
+    },
+    {
+      "id": "38effae5-c43a-49eb-98ce-7b91b3c05307",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS (TRATO DIRECTO)\n\nUSO EXCLUSIVO DE ABASTECIMIENTO\nN2 INTERNO] FECHA [7]\n\nREEMP. CARGO ANTER. N2 RENUNCIA\n\n12:ES OBLIGATORIO PARA TODA CONTRATACIÓN ADJUNTAR **HABILIDAD EN MERCADO\n\nPUBLICO*** (INSCRITO Y CUOTA PAGADA EN CHILEPROVEEDORES)\n22 PERSONAS DEL AREA DÉ LA SALUD, DEBEN ADJUNTAR ** CERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL\nDE:PRESTADORES INDIVIDUALES DE SALUD y\n\n42 PARA PERSONAS ADMINISTRATIVAS Y/O. AUXILIARES DE SERVICIO, ADJUNTAR CERTIFICADO DE CUARTO MEDIO\nRENDIDO. E\nLA PRESENTE SOLICITUD DE SERVICIO, DEBE SER TRAMITADA ANTES DEL INICIO DE LA\nPRESTACIÓ\n\nCENTRO DE COSTO/UNIDAD: GESTION DE LAS PERSONAS | 09-12-2025]\nANTECEDENTES PARA LA CONTRATACIÓN:\n\nTIPO DE SERVICIOS A CONTRATAR:\n| [MÉDICO GENERAL li 7] | x [PROFESIONAL NO CLÍNICO\nMÉDICO CON ESPECIALIDAD TÉCNICO\n| [OTRO PROFESIONAL CLÍNICO: : [ADMINISTRATIVO\n[__ [aux. DE SERVICIO\n\nJustificación de la Contratación: Realizar proceso de revisión de asistencia Ley Médica de todos los servicios\ndel hospital.\n\nNombre: Natalia Marlen Rojas Astudillo Rut: 10.651.374-0\nProfesión: Ingeniera Comercial Nacionalidad: Chilena\nN2 Registro Superintendencia de Salud: Especialidad:\n\nDomicilio: Miguel Claro 444 depto 32C\n\n57386 rasa 22]\nVALOR HORA/PRESTACIÓN MONTO MÁXIMO CONTRATACIÓN\n\nSOLICITA ADMINISTADOR DEL CONTRATO:\n\nP 3 “AUTORIZAN-DIRECTIVOS DEL HOSPITAL\npm coma te]\n\nFIRMA Y TIMBRE:\n\n \n\f"
+    },
+    {
+      "id": "2c855c70-5d95-4ca1-88cb-f3508d653810",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n     \n  \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n \n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: Manuel Exequiel Rodríguez Orellana RUT: 13.047.983-9\nProfesión: Técnico en Conectividad y Redes Nacionalidad: Chilena\n\nDomicilio: John Kennedy 12921, Santiago\nComuna: La Pintana Email: manuel.rodriguezoOredsalud.gob.cl\n\n  \n \n\n    \n\n \n \n\n   \n\n \n\n    \n\n     \n \n\n \n \n\nExclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\nDesarrollo Estratégico | servicIO(CR): [Técnologias de Información _ ] uniaDico: Jinformática |\n\nTIPO DE SERVICIOS A CONTRATAR w\n\nMEDICINA GENERAL [___ forro serv. PROFESIONAL CLÍNICO: SERV. PROFESIONAL NO CLÍNICO:\n| [MEDICINA CON ESPECIALIDAD:\n\n    \n \n\n \n \n   \n \n\n \n\n    \n         \n\n     \n \n   \n\n \n\n \n\n    \n \n \n\n   \n\n| ]serviciOS DE ENFERMERÍA [OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| serv. DEKINESIOLOGIA\n\nSERVICIOS DE TENS e ADMINISTRATIVO\n\n   \n    \n   \n\n¡Justificación de la Contratación:\n\nHORAS MENSUALES A\nCONTRATAR 176 horas FECHA TERMINO CONTRATO 31-05-2026\n\nMONTO MENSUAL\n1.320.000 600.000\nOro MENS Pq AS\n\n: 'ADÑ\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION TECNICO\nPROFESIONAL U OTRA CERTIFICACION. SOLO PARA SERVICIOS PROFESIONALES Y TECNICOS. pl]\n\n. ANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SEGURIDAD! SOLO RENOVACION:3 JA 3 % o |\n\n  \n  \n   \n   \n\n      \n  \n \n  \n\n  \n         \n    \n  \n\n \n\n \n  \n    \n\n   \n  \n  \n \n\n  \n   \n\nQUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: INDICAR CON UNA X]\nIrma Matus de la Parra ]\n\n   \n\nNOMBRE:\n\n     \n\n  \n\n \n\nCARGO: Jefatura C.R. Tecnologías de Informacón\n\nirma.matusdelaparra(Oredsalud.gob.cl\n241966\n\nTOA RECTAS DER MOSPAL\n\nSV Y\nNit )_| \"FIRMA Y TIMBRE: 4) ¿ /\n\nbo p aL ] + Z\nod Es ;\n\nQu Cl rc 7 von Jun cados Pé Z\n\n“[EecHem ori 05-01-2026 FECHA AUTORIZA: 05-01-2026\n\nISÚBDIRECIÓN: DESARROLLO ESTRATEGICO” SUBDIRECCIÓN ADMINISTRATIVA(S)\n\n     \n\n  \n \n\n \n\nCORREO:\n\n \n  \n\n \n\n \n  \n \n \n\n  \n\n \n\n \n\n    \n     \n  \n\n  \n\n \n \n\n \n\n  \n\n \n\n  \n\n \n\f"
+    },
+    {
+      "id": "d1038e33-1f7e-48fd-b4e1-005eb191bb8f",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n| SOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n  \n\n \n \n \n \n\n \n\nFECHA DE SOLICITUD:\n\n  \n\nNombre: JOSE FRANCISCO ORTIZ ARELLANO Rut: 12.628.664-3\nProfesión: TECNICO EN GASFITERIA Nacionalidad: CHILENA\nDomicilio: PASAJE BURIL N” 8648\n\nComuna: PUDAHUEL Email: joseortiz74(2 gmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna HepatiksB: AA\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n      \n\n \n\n   \n   \n  \n  \n  \n \n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n  \n\n \n\n \n\n \n\n \n\n   \n\nMEDICINA GENERAL pi PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS; SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA os FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A FECHA TERMINO\nc) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 990.000 CONTRATO $ 1.980.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBUGATORIO PARATODAS EAS SOLETUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOJRARA SERVICIOS CLINICOS. [A\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n \n\n   \n \n\n  \n \n\n  \n  \n  \n \n\n  \n\n \n   \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n   \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n    \n \n\n     \n   \n\nNOMBRE CRISTIAN MICHEL HERNANDEZ\n\n \n\n  \n\nMANTENIMIENTO INFRAESTRUCTURA\n\ncristian.michelO redsalud.gob.cl\n\n \n\nCARGO:\n\n  \n\nCORREO:\nANEXOS:\n\n     \n   \n \n\n \n\nFIRMA Y\n\n \n\f"
+    },
+    {
+      "id": "9cd5f96b-b5e3-4d1a-a36a-ca2edb0d29ce",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n|\nMINISTERIO DE SALUD |\n|\n|\n1\n\n \n\nNombre: HECTOR MARIO POBLETE VILLARREAL Rut: 8.866,456-6\nProfesión: TÉCNICO EN ADMINISTRACIÓN COMERCIO EXTERIOR Nacionalidad: CHILENA\nDomicilio: POETAS CHILENOS NO 1014\n\nComuna: MAIPU Email: mpoblete_736' hotmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\nN? Registro Superintendencia de Salud: Especialidad:\n\n \n\nIndicar si cuenta con vacuna Hepatitis B:\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nTIPO DE SERVICIOS A CONTRATAR\n\nMEDICINA GENERAL Ve PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\n\nMEDICINA CON ESPECIALIDAD:\n\n \n\n \n\n   \n   \n   \n   \n  \n \n\n \n\n \n\n \n\n \n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\n\n \n\n \n\n \n\n \n\n \n\nSERVICIOS DE ENFERMERÍA 'OTROS SERV. TECNICOS: Pl SERV. AUX. DE SERVICIO\nSERV. AA OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A\n\n£) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 1.540.000 CONTRATO $ 3.080.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nOBLIGATORIO PARA TODAS LAS\nSOLICTUDES\nSOLO PARA SERVICIOS CLINICOS.\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n    \n \n\n \n\n      \n \n \n \n \n \n      \n\n  \n  \n     \n   \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n  \n\n \n \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n \n\n| SOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\n\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA (DICAR ORMLUNAD\nCOMPROBADA: O A\nNOMBRE: SOLANGE AVILA OLIVARES ete\nCARGO: JEFE DE SERVICIOS GENERALES\nCORREO: solange.avilaMredsalud.gob.cl ospltal San Juan de Dig ds\n\nANEXOS: [286778 |] |] FIRMA Y TIÁBRE\nAT y -\n6 AUTORIZAN DIRECTIVOS DEL HOSPITAL 171\n\n \n \n\n \n\n \n\ne EDS\nFIRMA y images A ALO A FIRMA Y TIMBRE: , a\n\f"
+    },
+    {
+      "id": "0f1bdb37-41e8-48c7-808d-d2999a4d57e1",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: MANUEL ANTONIO FREDES QUIJADA Rut: 12.057.286-5\n\nProfesión: MAESTRO SOLDADOR Nacionalidad: CHILENA\nDomicilio: CALETA PISAGUA VIEJA 843\n\n   \n\n \n\n \n\nComuna: PUENTE ALTO Email: manuel.fredes.19670 gmail.com\n\nExclusivo para Prestación de Servicios Clínicos\nN* Registro Superintendencia de Salud: Especialidad:\nindicar si cuenta con vacuna Hepatitis B: A\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n \n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n   \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL Y PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\nJustificación de la Contratación:\n\n \n\n  \n  \n   \n   \n\n \n \n  \n \n  \n \n\n    \n\na) VALOR HORA 01.01.2026\n\n  \n\nb) HORAS MENSUALES A\nCONTRATAR\n\nc) MONTO MENSUAL\nAUTORIZADO (a*b)\n\nFECHA TERMINO\nMONTO TOTAL DEL\n$1-045.000 CONTRATO\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\nOBLIGATORIO PARA TODAS LAS SOLICTUDES\nSOLO PARA SERVICIOS CLINICOS.\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\n  \n\n$ 2.090.000\n\n  \n        \n\n     \n     \n    \n \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n  \n\n    \n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n     \n \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\ne CRISTIAN MICHEL HERNANDEZ\nCARGO: MANTENIMIENTO INFRAESTRUCTURA\n\nCORREO: cristian.michelO redsalud.gob.cl\nANEXOS: 242396 ZA ARA |\n\n\"a Dacuisos Ed .. AUTORIZAN DIRECTIVOS DEL HOSPITAL : LA 7] O\nY\n\nFIRMA Y Ain DAN\n\nSOLO RENOVACIONM\n\n \n\n \n\n \n\n3\ne\nRW:\ne\n\f"
+    },
+    {
+      "id": "c79fd9f4-d0e9-4e33-824b-65460613eda0",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE $\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\n\n \n\nA PROVEEDORES PERSONA NATURAL\n\n0 026 *Debe ser anterior al inicio de! servicio\n\n \n\n \n\n   \n\nXIMENA EDITH ROJA ALINA A\n\n \n\n    \n \n\n     \n\nN RMERA MAIRONA Nacionalidad: (>| NA\nDS \"PABTO P E U\n\nComuna: HUECHURABA Emal:X]MENA.ROJASOGMAIL.COM\n\nExclusivo para Prestacion de Servicios Clinicos\nN2 Registro Superintendencia de Salud: Especialidad: .\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\n» ANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nsusomecio: > Tssvaor > T ombnoca: [INVESTIGACIÓN\nTIPO DE SERVICIOS A CONTRATAR\n\nMEDICINA GENERAL [___ Jorro serv. PROFESIONAL CLÍNICO: | A_ [serv. PROFESIONAL NO CLÍNICO:\n| | mEDICINA.CON ESPECIALIDAD:\n\n     \n \n \n\n \n      \n   \n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\n| |servicios DE enfermería OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| | serv. DE kINESIOLOGIA OTROS SERV:\n\nJustificación de la Contratación:\n\nLIDERAR EQUIPO ETESA Y CONVENIOS NO CLÍNICOS\n\nADJUNTOS ALA SOLICITUD(Marcar:con una X)\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO, OBLIGATORIO PARA TODAS LAS\n***EL QUE DEBE SER ANTERIOR AI INICIO DE LOS SERVICIOS*** SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS.\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION SOLO PARA SERVICIOS PROFESIONALES Y\nTECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\n7 h _ANTECEDENTES DEL ADMINISTRADOR DEL CON]\n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SOLO RENOVACIÓN ———\nSEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: (INDICAR CON UNAM ii\n0\n\nNombre: |] Felipe Rosales Lillo\n\nCARGO: || Jefe Unidad de Investigación, Desarrollo, Docencia e Innovación\nCORREO: || felipe.rosalesfHredsalud.gob.cl\n\nANEXOS:\n\nA\nYA romer | aa ld |\nFECHA AUTORIZA: dy IA II faro TADA\ny N r\n\nUM AA le SUBDIRECCIÓN ADMINISTRATIVA\n\n \n\f"
+    },
+    {
+      "id": "9d90d741-afe3-453a-b817-4c28e729fb07",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n \n\nNombre: NORBERTO MONTECINOS CAMPOS Rut: 5,493.654-0\nProfesión: MAESTRO Nacionalidad: CHILENA\nDomicilio: SAN PABLO +$10877 DPTO 111\n\nComuna: LA FLORIDA Email: nono.montecino.camposOgmail.com\n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: o\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n \n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL e PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. A OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\nb) HORAS MENSUALES A | FECHA TERMINO CONTRATO 28.02.2026\n\nCONTRATAR\n\n€) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 1.320.000 CONTRATO $ 2.640.000\n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\nOBLIGATORIO PARA TODAS LAS\nSOLICTUDES\nSOLO PARA SERVICIOS CLINICOS. IA\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n  \n  \n \n\n \n \n    \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS***\n\n \n \n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n \n    \n     \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\nNOMBRE: SOLANGE AVILA OLIVARES\nCARGO: JEFE DE SERVICIOS GENERALES 3\ndl ¿o a\n\n56 selfiradmints\nCORREO: solange.avila Gredsalud.gob.cl Hospital San Juan di 9/0 los\nANEXOS: 286776 po RA TAE\n\ny\nAUTORIZAN DIRECTIVOS DEL HOSPITAL : ISE\n\nSOLO RENOVACION\n\n \n\n(INDICAR CON UNA X)\nS\n8 Jefe CC Servicios\n\n   \n\nGenerales\n\n  \n   \n   \n \n \n\n \n\n \n     \n\nEAT ERA\ncamana vitae: Loria ANNA FIRMA Y TIMBRE:\n\nA Y\n“a Das\n\n \n\n \n\n \n\f"
+    },
+    {
+      "id": "dd8d26f6-5b4c-47cf-ab4e-3d554c55a755",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES P£RSONA NATURAL\n\nFECHA DE SOLICITUD: 01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\nNombre: MARIA CRISTINA ASTROZA JARA Rut: 11,113.388-3\n\nProfesión: CONTADOR AUDITOR Nacionalidad: CHILENA\nDomicilio: GENERAL JOFRE + 70 DPTO 611\n\n \n\nComuna: SANTIAGO CENTRO Email: cristina.astroza(O gmail.com\n\nExclusivo para Prestación de Servicios Clínicos\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B:\n\n   \n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nSERVICIO(CR) CONTROL\n1 UNIDADI(CC): INTERNO\n\nTIPO DE SERVICIOS A CONTRATAR\n\nSUBDIRECION:\n\n \n    \n \n     \n\n      \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nMEDICINA GENERAL O PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\nSERV. A OTROS SERV:\n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA\n\n \n \n \n \n  \n\n \n\n \n\n01.01.2026\n\n9.000 FECHA INICIO CONTRATO\n\n28.02.2026\n\n  \n \n \n \n\nb) HORAS MENSUALES A 190 FECHA TERMINO\nCONTRATAR CONTRATO\nMONTO TOTAL DEL\n$ 1.710.000 CONTRATO\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n+**EL QUE DEBE SER ANTERIOR Al INICIO DE Los serviciosts» | OBLIGATORIO PARA TODAS LAS SOLICTUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOPARA' SERVICIOS CLINICOS:\n\nc) MONTO MENSUAL\n\nAUTORIZADO (a*b) $ 3.420.000\n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, SOLO PARA SERVICIOS PROFESIONALES Y\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n   \n  \n\n \n   \n    \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\nDEBORAH STUBING\nJEFA CONTROL INTERNO\ndeborah.stubingOredsalud.gob.cl\n\n   \n\nSOLO RENOVACION\n(INDICAR CON UNA X)\n\n   \n\n   \n\n  \n\nAGO po\n7\n\nAS\n\nNOMBRE\n\n \n\nCARGO:\n\n  \n\n  \n \n \n\nCORREO:\nANEXOS:\n\n   \n  \n  \n  \n\n286842\n\n \n\n \n\nAUTORIZAN DIRECTIVOS DEL HOSPITAL :\n\nCIDRAA Y\n\f"
+    },
+    {
+      "id": "8f69e740-053a-4105-9ba5-992812dabfbb",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n \n \n\n \n  \n    \n   \n    \n \n\nMINISTERIO DE SALUD\n\nSERVICIO SALUD METROPOLITANO OCCIDENTE +0\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\n\nA PROVEEDORES PERSONA NATURAL\n\n  \n\n    \n\nPO Q\n\nNombre Mew Costelol Ploro, aut: +03, 593-/ |]\nProfesión: EnlerrmtAQ . Nacionalidad:  ChelenQ\n\n'omicilio: O a RS A e e\no Exclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: ZN ara? Especialidad:\n\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\n      \n  \n\n'\n\n  \n     \n\n \n    \n\n        \n   \n   \n \n   \n       \n   \n \n \n\n   \n\nuo | 3PDE [sw] 6209  Tuwwwo[ bo |\n£ TIPO DE SERVICIOS A CONTRATAR.\n\n| [mEDICINA GENERAL [Tormo serv. PROFESIONAL CLÍNICO: — | JSERV. PROFESIONALNO CLÍNICO:\n| — [meDicina CON ESPECIALIDAD: CocUL.CPLD\n\nSERVICIOS DE TE! SERV, ADMINISTRATIVO\n[o SERVICIOS DE ENFERMERÍA ¡OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n\n \n   \n\n  \n \n\n \n\n       \n\n \n   \n\n| ]serv. DE KINESIOLOGIA OTROS SERV:\nJustificación de la Contratación: Ñ y\nO LS Lo compliyiolo? 7 de La nokucro\n\n \n\nDr, 01,20%\nHORAS MENSUALES A - FECHA TERMINÓ 1,0\nPm al 2\n\nMONTO MENSUAL 000 — MONTO TOTAL DEL\nAUTORIZADO 541.404 087 CONTRATO A. 4GL.0OO 7\n\n   \n\n        \n\n   \n\n \n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\n   \n    \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO, OBLIGATORIO PARA TODAS LAS LA\n\n***EL QUE DEBE SER ANTERIOR A5 INICIO DE LOS SERVICIOS*** : SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN El REGISTRO NACIONAL DE PRESTADORES\n\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION — | SOLO PARA SERVICIOS PROFESIONALES Y\nTECNICO PROFESIONAL U OTRA CERTIFICACION. TECNICOS.\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SOLO RENOVACIÓN\nSEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA! INDICAR CON UNA X]\n\nnomere: [gn lera farez Honor\n\n   \n  \n     \n\n   \n  \n\n  \n\n \n\n    \n   \n\nAUTOR: A E\nqe FIRMA Y TIMBRE:\n\nOQ pal Z\n\nVameudiomes | > ¿oa oo]\n\f\n \n\nCERTIFICADO DE ACREDITACIÓN CONFIANZA Y SEGURIDAD CON EL PROVEEDOR\n\nSantiago, _09 de __enero__ 2026\n\nEl Administrador de Contrato, suscribe que los proveedores, deben continuar con las distintas\nPrestaciones de Servicios necesarias para el Hospital San Juan de Dios, quienes las han desarrollan\nde manera íntegra y oportuna, donde considerando la contingencia de pandemia y regreso de los\npacientes a sus controles de salud, las intervenciones quirúrgicas y/o labores administrativas y de\napoyo a la gestión, el Hospital requiere contar los siguientes servicios\n\n \n\nNOMBRE RUT | TIPO DE SERVICIOS\n\n \n\n \n\nMaría del Rosario Costabal Llona 7037593-1 | Codificación GRD\n\n \n\nLa seguridad se encuentra acreditada por la aprobación técnica desde el Administrado de Contrato\nen los del Hospital San Juan de Dios-CDT, no cuenta con registro de incidencias informadas respecto\nal servicio contratado.\n\nEn vista de lo anterior, se certifica que para efectos de contratación y posterior proceso de\nsuministro de dichos servicios, se hace necesario y factible acudir a la causal definida en el Artículo\n8, letra g) de la Ley 19.886, cuando por la naturaleza de la negociación, existan circunstancias o\ncaracterísticas del contrato que hagan del todo indispensable acudir al trato o contratación directa,\nsegún los criterios o casos que señale el reglamento de esta ley, esto es, el Artículo 10, N* 7, letra f),\ncuando por la magnitud e importancia que implica la contratación se hace indispensable recurrir a\nun proveedor determinado en razón de la confianza y seguridad que se derivan de su experiencia\ncomprobada en la provisión de los bienes o servicios requeridos, y siempre que se estime\nfundadamente que no existen otros proveedores que otorguen esa seguridad y confianza.\n\n  \n   \n\narlene Pavez M\n\n \n\n \n\n$,\non\nE ss An$ s:\ne\n\na y\ná Ss ¿p-CoT\nADMINISTRADOR DE CONTRATÓ A\n\nHOSPITAL SAN JUAN DE DIOS- CD.\"\n\n \n\f"
+    },
+    {
+      "id": "6fc648da-96fc-488d-9635-6a242d88bea4",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n \n\n   \n \n\nFECHA DE SOLICITUD:\n\n   \n \n\n*Debe ser anterior al inicio del servicio\n\n \n\nNombre: LEONARDO ENRIQUE CAMPOS VARGAS Rut: 11.632.069-K\nProfesión: TECNICO EN CONTABILIDAD Nacionalidad: CHILENA\nDomicilio: VOLCÁN QUIZAPÚ $612 TALAGANTE REGIÓN METROPOLITANA\n\nComuna: TALAGANTE Email: leocampito3420'gmail.com\n\n \n  \n \n \n\n   \n\nExclusivo para Prestación de Servicios Clínicos\nEspecialidad:\n\nA E...\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\nSERVICIO(CR) CONTROL\n: UNIDAD(CC): INTERNO\n\n \n  \n \n\nN? Registro Superintendencia de Salud:\nIndicar si cuenta con vacuna Hepatitis B:\n\n \n\n   \n\n \n\n       \n   \n  \n\n \n\nSUBDIRECION:\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\nTIPO DE SERVICIOS A CONTRATAR\nMEDICINA GENERAL nv PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n— SERVICIOS DE TENS SERV. ADMINISTRATIVO\n7] SERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS: A] SERV. AUX. DE SERVICIO\nSERV. > OTROS SERV:\n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\nFECHA TERMINO\nCONTRATO\nMONTO TOTAL DEL\n$ 855.000 CONTRATO\n\nADJUNTOS A LA SOLICITUD (Marcar con una X)\n\n \n\n \n  \n  \n\n      \n      \n  \n \n  \n \n \n\na) VALOR HORA 01.01.2026\n\n28.02.2026\n\n \n\nb) HORAS MENSUALES A\nCONTRATAR\n\nc) MONTO MENSUAL\nAUTORIZADO (a*b)\n\n    \n   \n\n       \n   \n\n$ 1.710.000\n\n \n  \n\n \n\n  \n    \n   \n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR AI INICIO DE LOS SERVICIOS***\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD.\n\n  \n \n\nOBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nSOLO PARA SERVICIOS CLINICOS.\n\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\n  \n   \n\n    \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n \n \n  \n \n\n     \n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n   \n \n  \n  \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n\nSOLO RENOVACION\n\n \n\nNOMBRE\n\n \n \n \n \n\nDEBORAH STUBING\n\n   \n  \n \n\nCARGO: JEFA CONTROL INTERNO\nCORREO: deborah.stubingO gl\n\nredsalud.gob.cl\n286842 A a\n\n   \n \n\n \n\n \n\nFIRMA Y\n\n \n\f"
+    },
+    {
+      "id": "51b2c668-62bc-4f1d-9452-027bfcd42724",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS (TRATO DIRECTO)\n\nUSO EXCLUSIVO DE ABASTECIMIENTO\nN2 INTERNO] FECHA [7]\n\nREEMP. CARGO ANTER. N2 RENUNCIA\n\n12:ES OBLIGATORIO PARA TODA CONTRATACIÓN ADJUNTAR **HABILIDAD EN MERCADO\n\nPUBLICO*** (INSCRITO Y CUOTA PAGADA EN CHILEPROVEEDORES)\n22 PERSONAS DEL AREA DÉ LA SALUD, DEBEN ADJUNTAR ** CERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL\nDE:PRESTADORES INDIVIDUALES DE SALUD y\n\n42 PARA PERSONAS ADMINISTRATIVAS Y/O. AUXILIARES DE SERVICIO, ADJUNTAR CERTIFICADO DE CUARTO MEDIO\nRENDIDO. E\nLA PRESENTE SOLICITUD DE SERVICIO, DEBE SER TRAMITADA ANTES DEL INICIO DE LA\nPRESTACIÓ\n\nCENTRO DE COSTO/UNIDAD: GESTION DE LAS PERSONAS | 09-12-2025]\nANTECEDENTES PARA LA CONTRATACIÓN:\n\nTIPO DE SERVICIOS A CONTRATAR:\n| [MÉDICO GENERAL li 7] | x [PROFESIONAL NO CLÍNICO\nMÉDICO CON ESPECIALIDAD TÉCNICO\n| [OTRO PROFESIONAL CLÍNICO: : [ADMINISTRATIVO\n[__ [aux. DE SERVICIO\n\nJustificación de la Contratación: Realizar proceso de revisión de asistencia Ley Médica de todos los servicios\ndel hospital.\n\nNombre: Natalia Marlen Rojas Astudillo Rut: 10.651.374-0\nProfesión: Ingeniera Comercial Nacionalidad: Chilena\nN2 Registro Superintendencia de Salud: Especialidad:\n\nDomicilio: Miguel Claro 444 depto 32C\n\n57386 rasa 22]\nVALOR HORA/PRESTACIÓN MONTO MÁXIMO CONTRATACIÓN\n\nSOLICITA ADMINISTADOR DEL CONTRATO:\n\nP 3 “AUTORIZAN-DIRECTIVOS DEL HOSPITAL\npm coma te]\n\nFIRMA Y TIMBRE:\n\n \n\f"
+    },
+    {
+      "id": "dc89938d-8ea3-46f9-a681-d48870064d63",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n     \n  \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n\nSOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n \n\nANTECEDENTES DEL PROVEEDOR\n\nNombre: Manuel Exequiel Rodríguez Orellana RUT: 13.047.983-9\nProfesión: Técnico en Conectividad y Redes Nacionalidad: Chilena\n\nDomicilio: John Kennedy 12921, Santiago\nComuna: La Pintana Email: manuel.rodriguezoOredsalud.gob.cl\n\n  \n \n\n    \n\n \n \n\n   \n\n \n\n    \n\n     \n \n\n \n \n\nExclusivo para Prestacion de Servicios Clinicos\n\nN2 Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna Hepatitis B: Esquema completo Covid (si/no):\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\nDesarrollo Estratégico | servicIO(CR): [Técnologias de Información _ ] uniaDico: Jinformática |\n\nTIPO DE SERVICIOS A CONTRATAR w\n\nMEDICINA GENERAL [___ forro serv. PROFESIONAL CLÍNICO: SERV. PROFESIONAL NO CLÍNICO:\n| [MEDICINA CON ESPECIALIDAD:\n\n    \n \n\n \n \n   \n \n\n \n\n    \n         \n\n     \n \n   \n\n \n\n \n\n    \n \n \n\n   \n\n| ]serviciOS DE ENFERMERÍA [OTROS SERV. TECNICOS: SERV. AUX. DE SERVICIO\n| serv. DEKINESIOLOGIA\n\nSERVICIOS DE TENS e ADMINISTRATIVO\n\n   \n    \n   \n\n¡Justificación de la Contratación:\n\nHORAS MENSUALES A\nCONTRATAR 176 horas FECHA TERMINO CONTRATO 31-05-2026\n\nMONTO MENSUAL\n1.320.000 600.000\nOro MENS Pq AS\n\n: 'ADÑ\n\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBLIGATORIO PARA TODAS LAS SOLICTUDES\n\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE PRESTADORES\nINDIVIDUALES DE SALUD. SOLO PARA SERVICIOS CLINICOS. |\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO, CERTIFICACION TECNICO\nPROFESIONAL U OTRA CERTIFICACION. SOLO PARA SERVICIOS PROFESIONALES Y TECNICOS. pl]\n\n. ANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA CONFIANZA Y SEGURIDAD! SOLO RENOVACION:3 JA 3 % o |\n\n  \n  \n   \n   \n\n      \n  \n \n  \n\n  \n         \n    \n  \n\n \n\n \n  \n    \n\n   \n  \n  \n \n\n  \n   \n\nQUE SE DERIVAN DE SU EXPERIENCIA COMPROBADA: INDICAR CON UNA X]\nIrma Matus de la Parra ]\n\n   \n\nNOMBRE:\n\n     \n\n  \n\n \n\nCARGO: Jefatura C.R. Tecnologías de Informacón\n\nirma.matusdelaparra(Oredsalud.gob.cl\n241966\n\nTOA RECTAS DER MOSPAL\n\nSV Y\nNit )_| \"FIRMA Y TIMBRE: 4) ¿ /\n\nbo p aL ] + Z\nod Es ;\n\nQu Cl rc 7 von Jun cados Pé Z\n\n“[EecHem ori 05-01-2026 FECHA AUTORIZA: 05-01-2026\n\nISÚBDIRECIÓN: DESARROLLO ESTRATEGICO” SUBDIRECCIÓN ADMINISTRATIVA(S)\n\n     \n\n  \n \n\n \n\nCORREO:\n\n \n  \n\n \n\n \n  \n \n \n\n  \n\n \n\n \n\n    \n     \n  \n\n  \n\n \n \n\n \n\n  \n\n \n\n  \n\n \n\f"
+    },
+    {
+      "id": "b80e4791-69e9-48a4-bb5f-22404e443cc7",
+      "estado": "INGRESADA",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "total_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "texto_crudo": "\n \n\nMINISTERIO DE SALUD\nSERVICIO SALUD METROPOLITANO OCCIDENTE\nHOSPITAL SAN JUAN DE DIOS - CDT\n| SOLICITUD DE COMPRA DE SERVICIOS\nA PROVEEDORES PERSONA NATURAL\n\n01.01.2026 *Debe ser anterior al inicio del servicio\n\nANTECEDENTES DEL PROVEEDOR\n\n   \n\n  \n \n  \n\n \n \n \n \n\n \n\nFECHA DE SOLICITUD:\n\n  \n\nNombre: JOSE FRANCISCO ORTIZ ARELLANO Rut: 12.628.664-3\nProfesión: TECNICO EN GASFITERIA Nacionalidad: CHILENA\nDomicilio: PASAJE BURIL N” 8648\n\nComuna: PUDAHUEL Email: joseortiz74(2 gmail.com\n\n \n\nExclusivo para Prestación de Servicios Clínicos\n\nN? Registro Superintendencia de Salud: Especialidad:\nIndicar si cuenta con vacuna HepatiksB: AA\n\nANTECEDENTES DE LOS SERVICIOS SOLICITADOS\n\n. SERVICIO(CR) MANTENIMIENTO\n\nTIPO DE SERVICIOS A CONTRATAR\n\n \n\n      \n\n \n\n   \n   \n  \n  \n  \n \n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n  \n\n \n\n \n\n \n\n \n\n   \n\nMEDICINA GENERAL pi PROFESIONAL SERV. PROFESIONAL NO CLÍNICO:\nMEDICINA CON ESPECIALIDAD:\n\nSERVICIOS DE TENS SERV. ADMINISTRATIVO\nSERVICIOS DE ENFERMERÍA OTROS SERV. TECNICOS; SERV. AUX. DE SERVICIO\nSERV. OTROS SERV:\n\n \n\n \n\n \n\n \n\n \n\n \n\nJustificación de la Contratación:\n\na) VALOR HORA os FECHA INICIO CONTRATO 01.01.2026\nb) HORAS MENSUALES A FECHA TERMINO\nc) MONTO MENSUAL MONTO TOTAL DEL\nAUTORIZADO (a*b) $ 990.000 CONTRATO $ 1.980.000\nADJUNTOS A LA SOLICITUD (Marcar con una X)\nCERTIFICADO HABILIDAD EN MERCADO PUBLICO,\n***EL QUE DEBE SER ANTERIOR Al INICIO DE LOS SERVICIOS*** OBUGATORIO PARATODAS EAS SOLETUDES\nCERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL DE\nPRESTADORES INDIVIDUALES DE SALUD. SOLOJRARA SERVICIOS CLINICOS. [A\nSOLO PARA SERVICIOS PROFESIONALES Y\nTECNICOS.\n\nANTECEDENTES DEL ADMINISTRADOR DEL CONTRATO\n\n \n\n \n\n   \n \n\n  \n \n\n  \n  \n  \n \n\n  \n\n \n   \n \n\nDEBEN ADJUNTAR TITULO Y/O CERTIFICADO DE TITULO,\nCERTIFICACION TECNICO PROFESIONAL U OTRA CERTIFICACION.\n\n    \n   \n\n  \n\nSOLICITA ADMINISTADOR DEL CONTRATO EN RAZÓN DE LA\nCONFIANZA Y SEGURIDAD QUE SE DERIVAN DE SU EXPERIENCIA\nCOMPROBADA:\n\n \n    \n \n\n     \n   \n\nNOMBRE CRISTIAN MICHEL HERNANDEZ\n\n \n\n  \n\nMANTENIMIENTO INFRAESTRUCTURA\n\ncristian.michelO redsalud.gob.cl\n\n \n\nCARGO:\n\n  \n\nCORREO:\nANEXOS:\n\n     \n   \n \n\n \n\nFIRMA Y\n\n \n\f"
+    }
+  ]
+}
