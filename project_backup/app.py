@@ -1,31 +1,32 @@
-from core.pdf_reader import extraer_texto_pdf
-from core.parsers import construir_solicitud_desde_texto
-from core.datastore import cargar_data, guardar_data
-from core.states import EstadoSolicitud
-import uuid
+print("Import OK")
+
+from core.datastore import cargar_data, guardar_data, agregar_solicitud_desde_pdf
+from core.pdf_ingestion import procesar_pdf
 import os
+
+RUTA_PDFS = "input_pdfs"
 
 def main():
     data = cargar_data()
-    carpeta_pdfs = "input/pdfs"
 
-    os.makedirs(carpeta_pdfs, exist_ok=True)
+    if not os.path.exists(RUTA_PDFS):
+        print("📂 No existe carpeta input_pdfs")
+        return
 
-    for archivo in os.listdir(carpeta_pdfs):
-        if archivo.lower().endswith(".pdf"):
-            ruta_pdf = os.path.join(carpeta_pdfs, archivo)
-            print(f"📄 Procesando PDF: {archivo}")
+    archivos = [f for f in os.listdir(RUTA_PDFS) if f.lower().endswith(".pdf")]
 
-            texto = extraer_texto_pdf(ruta_pdf)
-            solicitud = construir_solicitud_desde_texto(texto)
+    if not archivos:
+        print("⚠️ No hay PDFs para procesar")
+        return
 
-            solicitud["id"] = str(uuid.uuid4())
-            solicitud["estado"] = EstadoSolicitud.INGRESADA
-
-            data["solicitudes"].append(solicitud)
+    for pdf in archivos:
+        ruta = os.path.join(RUTA_PDFS, pdf)
+        datos_pdf = procesar_pdf(ruta)
+        agregar_solicitud_desde_pdf(data, datos_pdf)
+        print(f"✅ PDF {pdf} incorporado como solicitud")
 
     guardar_data(data)
-    print("✅ PDFs procesados y solicitudes creadas")
+    print("💾 Data guardada en data.json")
 
 if __name__ == "__main__":
     main()
