@@ -1,3 +1,4 @@
+from core.field_extractor import extraer_campos_desde_texto
 import os
 import pytesseract
 from pdf2image import convert_from_path
@@ -48,8 +49,13 @@ def procesar_pdf(ruta_pdf):
     Pipeline completo: PDF → texto → campos
     """
     print(f"📄 Procesando PDF: {ruta_pdf}")
+
     texto = extraer_texto_pdf(ruta_pdf)
+
+    # Extraer campos desde el texto
     campos = extraer_campos_desde_texto(texto)
+
+    print("📋 Campos detectados:", campos)
 
     return {
         "archivo": os.path.basename(ruta_pdf),

@@ -1601,6 +1601,206 @@
       },
       "unidad": "",
       "errores": []
+    },
+    {
+      "id": "96467c1e-3446-42bb-8d8b-a8b706a435d3",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "ad02d5d6-47ae-4af5-baa1-206f0a1a2f4c",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "50895159-a56a-4697-8260-f035b2095926",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "2e8628af-21ac-4031-81a6-c70061cc81b7",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "00171142-4998-4213-b27c-a32ca77f4efc",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "5022217f-18f0-47e2-833d-fe645580f4e7",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "1aa43ea0-b7cd-49a5-8fbb-23f87aba0d99",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "b09b94a0-bb6b-4d10-909d-0e154f2ccf2c",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "3618c842-1c8a-4770-aec7-9d0a57c6f5f2",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
+    },
+    {
+      "id": "42192605-63d4-438a-91cd-0b4d69a3fa0d",
+      "estado": "INGRESADA",
+      "origen": "PDF",
+      "proveedor": {
+        "rut": "",
+        "nombre": ""
+      },
+      "finanzas": {
+        "valor_hora": null,
+        "horas_mensuales": null,
+        "monto_mensual": null
+      },
+      "fechas": {
+        "inicio": "",
+        "termino": ""
+      },
+      "unidad": "",
+      "errores": []
     }
   ]
 }
